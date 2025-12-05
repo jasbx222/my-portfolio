@@ -107,6 +107,11 @@ const dataportfolio = [{
         description:"system for efficient management of products, orders, and financial records.",
         link: "#",
     },
+    {
+        img: "/Capture7.JPG",
+        description:"Build simple website for angz app",
+        link: "#",
+    },
    
  
 ];
